@@ -62,7 +62,7 @@ def login():
         
         if user:
             response = make_response(redirect('/'))
-            response.set_cookie('username', user[1]) # user[1] - это имя пользователя
+            response.set_cookie('username', user[1])
             return response
         else:
             return 'Неверный логин или пароль. <a href="/login">Попробовать снова</a>'
